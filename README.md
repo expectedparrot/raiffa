@@ -20,6 +20,8 @@ It includes copyable commands, an interactive preview, and a saved decision memo
 See also the [worked lawsuit example](examples/leg01/README.md),
 [implementation notes](docs/finite-models.md), and [changelog](CHANGELOG.md).
 
+Planning a study with Raiffa? Read the [workflow guide](raiffa/docs_content/workflow.md) before drafting the plan. It is available before installation.
+
 ## Install
 
 Python 3.11 or newer on macOS or Linux is required. The revision store uses POSIX
