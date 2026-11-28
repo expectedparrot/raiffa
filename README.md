@@ -20,7 +20,7 @@ It includes copyable commands, an interactive preview, and a saved decision memo
 See also the [worked lawsuit example](examples/leg01/README.md),
 [implementation notes](docs/finite-models.md), and [changelog](CHANGELOG.md).
 
-Planning a study with Raiffa? Read the [workflow guide](raiffa/docs_content/workflow.md) before drafting the plan. It is available before installation.
+Run `raiffa guide` for the workflow and `raiffa next` in the project directory for the next step. The [workflow guide](raiffa/docs_content/workflow.md) is also available before installation.
 
 ## Install
 
